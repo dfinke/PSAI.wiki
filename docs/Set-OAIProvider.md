@@ -1,10 +1,3 @@
----
-external help file: PSAI-help.xml
-Module Name: psai
-online version: https://platform.openai.com/docs/api-reference/threads/deleteThread
-schema: 2.0.0
----
-
 # Set-OAIProvider
 
 ## SYNOPSIS

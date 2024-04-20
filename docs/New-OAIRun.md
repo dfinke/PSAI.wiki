@@ -1,10 +1,3 @@
----
-external help file: PSAI-help.xml
-Module Name: psai
-online version: https://platform.openai.com/docs/api-reference/messages/createMessage
-schema: 2.0.0
----
-
 # New-OAIRun
 
 ## SYNOPSIS

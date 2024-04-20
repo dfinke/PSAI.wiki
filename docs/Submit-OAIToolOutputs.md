@@ -1,10 +1,3 @@
----
-external help file: PSAI-help.xml
-Module Name: psai
-online version: https://platform.openai.com/docs/api-reference/runs/submitToolOutputs
-schema: 2.0.0
----
-
 # Submit-OAIToolOutputs
 
 ## SYNOPSIS
